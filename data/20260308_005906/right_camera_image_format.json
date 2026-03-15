@@ -1,0 +1,1 @@
+{"width":1280,"height":960,"format":"YUV_420_888","planes":[{"rowStride":1280,"pixelStride":1,"bufferSize":1228800},{"rowStride":1280,"pixelStride":2,"bufferSize":614399},{"rowStride":1280,"pixelStride":2,"bufferSize":614399}],"baseTime":{"baseMonoTimeNs":1000448770484,"baseUnixTimeMs":1772960276898}}
